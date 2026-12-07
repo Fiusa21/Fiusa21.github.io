@@ -48,4 +48,7 @@
       url: https://shop.niftee.eu/event/core-fest-goes-back-to-the-roots-stuttgart-club--xd8egk
 
 - year: 2027
-  shows: []
+  shows: 
+    - date: 2027-11-06
+      name: Core Fest (EWS Arena Göppingen)
+      url: https://frontxrow.shop/collections/core-fest-2027-tickets
